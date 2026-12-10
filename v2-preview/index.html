@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>廚房探索週 親子手冊 · Family Learning V2.0-D</title>
+  <link rel="preload" as="fetch" crossorigin href="./weeks/catalog.json?v=2.0-c.1">
+  <link rel="preload" as="image" href="./weeks/2026-w50-kitchen/revisions/rev-0001/pages/01-cover.webp?v=2.0-c.1">
+  <link rel="modulepreload" href="./reader/gesture-engine.js">
+  <link rel="stylesheet" href="./reader/reader.css?v=2.0-c.1">
+</head>
+<body>
+  <header class="fl-chrome" aria-label="閱讀器選單">
+    <button
+      id="fl-menu-btn"
+      class="fl-menu-btn"
+      type="button"
+      aria-label="開啟閱讀設定"
+      aria-expanded="false"
+      aria-controls="fl-menu-panel"
+    >
+      <span class="fl-menu-icon" aria-hidden="true">⋯</span>
+    </button>
+
+    <div id="fl-menu-panel" class="fl-menu-panel" role="dialog" aria-label="閱讀設定" hidden>
+      <label class="fl-menu-row">
+        <span class="fl-menu-label">章節跳轉</span>
+        <select id="fl-jump" class="fl-select" aria-label="跳至章節"></select>
+      </label>
+
+      <div class="fl-menu-actions">
+        <button id="fl-layout-btn" class="fl-action-btn" type="button">版面：自動</button>
+        <button id="fl-full-btn" class="fl-action-btn" type="button">⛶ 全螢幕</button>
+      </div>
+
+      <div class="fl-menu-footer">
+        <span id="fl-version">V2.0-C</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="fl-stage" class="fl-stage" aria-label="電子繪本閱讀區">
+    <div id="fl-zoom-layer" class="fl-zoom-layer">
+      <div id="fl-book-host" class="fl-book-host"></div>
+    </div>
+  </main>
+
+  <div id="fl-page-pill" class="fl-pill fl-page-pill" aria-live="polite"></div>
+  <div id="fl-toast" class="fl-pill fl-toast" role="status" aria-live="polite"></div>
+
+  <script src="./vendor/page-flip-2.0.7.browser.js?v=2.0.7"></script>
+  <script type="module" src="./reader/reader.js?v=2.0-c.1"></script>
+</body>
+</html>

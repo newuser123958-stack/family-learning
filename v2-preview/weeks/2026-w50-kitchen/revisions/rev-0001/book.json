@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "2.1-b",
+  "readerVersion": "2.0-d",
+  "id": "2026-w50-kitchen",
+  "year": 2026,
+  "week": 50,
+  "title": "廚房探索週 親子手冊",
+  "topic": "",
+  "tags": [],
+  "ageGroup": "4-6",
+  "createdAt": "2026-12-10T03:29:23+00:00",
+  "updatedAt": "2026-12-10T03:29:23+00:00",
+  "revision": "rev-0001",
+  "sourcePdf": "source.pdf",
+  "aspectRatio": 0.706670435450384,
+  "dpi": 200,
+  "pageCount": 9,
+  "pages": [
+    {
+      "index": 0,
+      "pdfPage": 1,
+      "slug": "01-cover",
+      "file": "pages/01-cover.webp",
+      "title": "封面與安全守則",
+      "role": "cover",
+      "width": 1653,
+      "height": 2339
+    },
+    {
+      "index": 1,
+      "pdfPage": 2,
+      "slug": "02-day1",
+      "file": "pages/02-day1.webp",
+      "title": "第 1 天 冰塊放在哪裡融得最快？",
+      "role": "content",
+      "width": 1653,
+      "height": 2339
+    },
+    {
+      "index": 2,
+      "pdfPage": 3,
+      "slug": "03-day2",
+      "file": "pages/03-day2.webp",
+      "title": "第 2 天 怎樣讓雞蛋浮起來？",
+      "role": "content",
+      "width": 1653,
+      "height": 2339
+    },
+    {
+      "index": 3,
+      "pdfPage": 4,
+      "slug": "04-day3",
+      "file": "pages/04-day3.webp",
+      "title": "第 3 天 麵團為什麼會長大？",
+      "role": "content",
+      "width": 1653,
+      "height": 2339
+    },
+    {
+      "index": 4,
+      "pdfPage": 5,
+      "slug": "05-day4",
+      "file": "pages/05-day4.webp",
+      "title": "第 4 天 我們吃的東西從哪裡來？",
+      "role": "content",
+      "width": 1653,
+      "height": 2339
+    },
+    {
+      "index": 5,
+      "pdfPage": 6,
+      "slug": "06-day5",
+      "file": "pages/06-day5.webp",
+      "title": "第 5 天 一半是多少？",
+      "role": "content",
+      "width": 1653,
+      "height": 2339
+    },
+    {
+      "index": 6,
+      "pdfPage": 7,
+      "slug": "07-day6",
+      "file": "pages/07-day6.webp",
+      "title": "第 6 天 開一家小餐廳",
+      "role": "content",
+      "width": 1653,
+      "height": 2339
+    },
+    {
+      "index": 7,
+      "pdfPage": 8,
+      "slug": "08-day7",
+      "file": "pages/08-day7.webp",
+      "title": "第 7 天 我是廚房小老師",
+      "role": "content",
+      "width": 1653,
+      "height": 2339
+    },
+    {
+      "index": 8,
+      "pdfPage": 9,
+      "slug": "09-review",
+      "file": "pages/09-review.webp",
+      "title": "本週 21 個英文單字",
+      "role": "back-cover",
+      "width": 1653,
+      "height": 2339
+    }
+  ],
+  "checksums": {
+    "source.pdf": "c69bee8365ba03ee5064a9e77ad94801bdc9a98bc08b965df870c8d7a3ce6000",
+    "pages/01-cover.webp": "3f319a39c99b8e83e212862578519a992a94d8e40af914dac01528004074e970",
+    "pages/02-day1.webp": "f5fe77f90aba8553319a87b2e32e462883c14c27a105b946cb543d97d4fe1b85",
+    "pages/03-day2.webp": "7bbd7a3568823eaa21ba45c1ceca3d255a92a6ebeab653474dcb2aba9c01cee7",
+    "pages/04-day3.webp": "023c38f46b76bff5d9a4bf6d8131728609d071c5a506dd6946ae047f0ce0227c",
+    "pages/05-day4.webp": "ce0dd67509124063fa39dcd9a91e75bb031387c90f4f11fd558d017d8f20b573",
+    "pages/06-day5.webp": "b43ee09ff44f65404c67077cce3b44a92d6cfc8f0058f7e0477ace7424767395",
+    "pages/07-day6.webp": "f8d7d075dd7f140002c3df9b32e81ebda4852144be0f623d5ef62d2a422262da",
+    "pages/08-day7.webp": "9a9006d652df626d8b436f5c390610c62d82c0aa08c80dc9971f83358018e562",
+    "pages/09-review.webp": "bd38188fd6e1963a3b48264dbc62773405cf7baba432ee8ead29625e6a0db445"
+  }
+}

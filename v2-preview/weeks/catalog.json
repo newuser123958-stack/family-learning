@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "2.1-b",
+  "readerVersion": "2.0-d",
+  "version": "V2.1-B",
+  "activeWeek": "2026-w50-kitchen",
+  "weeks": [
+    {
+      "id": "2026-w50-kitchen",
+      "title": "廚房探索週 親子手冊",
+      "year": 2026,
+      "week": 50,
+      "topic": "",
+      "tags": [],
+      "ageGroup": "4-6",
+      "currentRevision": "rev-0001",
+      "revisions": [
+        "rev-0001"
+      ],
+      "path": "weeks/2026-w50-kitchen/revisions/rev-0001",
+      "createdAt": "2026-12-10T03:29:23+00:00",
+      "updatedAt": "2026-12-10T03:29:23+00:00",
+      "pageCount": 9
+    }
+  ]
+}
